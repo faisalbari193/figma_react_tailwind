@@ -1,0 +1,106 @@
+@import "tailwindcss";
+@theme {
+  --font-inter: "Inter", sans-serif;
+}
+.container {
+  @apply max-w-330 mx-auto px-2.5 md:px-0;
+}
+.menu ul li a {
+  @apply font-inter text-[18px] text-white leading-6.5 font-normal  duration-500;
+}
+.menu ul li a:hover {
+  @apply text-[#4756DF] font-bold;
+}
+@theme {
+  --shadow-custom: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+/* .slick-dots {
+  bottom: 53px !important;
+  display: flex !important;
+  justify-content: center !important;
+}
+.slick-slide {
+  transition: all 0.3s ease;
+}
+.slick-dots li {
+  width: 24px !important;
+  height: 24px !important;
+  background-color: #7456df !important;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 2px !important;
+}
+.slick-dots li button {
+  width: 16px !important;
+  height: 16px !important;
+  border-radius: 50% !important;
+}
+.slick-dots li button:before {
+  display: none !important;
+}
+.slick-dots li.slick-active {
+  background-color: white !important;
+}
+.slick-dots li.slick-active button {
+  background-color: #7456df !important;
+} */
+/* ======== YOUR CUSTOM DOTS (UPDATED WITH MOBILE FIX) ======== */
+
+.slick-dots {
+  bottom: 53px !important;
+  display: flex !important;
+  justify-content: center !important;
+}
+
+/* ---------- MOBILE FIX ---------- */
+@media (max-width: 640px) {
+  .slick-dots {
+    bottom: 22px !important;
+  }
+}
+
+/* Smooth slide transition */
+.slick-slide {
+  transition: all 0.3s ease;
+}
+
+/* Dot container */
+.slick-dots li {
+  width: 24px !important;
+  height: 24px !important;
+  background-color: #7456df !important;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 2px !important;
+}
+
+/* Inner dot */
+.slick-dots li button {
+  width: 16px !important;
+  height: 16px !important;
+  border-radius: 50% !important;
+}
+
+/* Remove default slick dot */
+.slick-dots li button:before {
+  display: none !important;
+}
+
+/* Active dot style */
+.slick-dots li.slick-active {
+  background-color: white !important;
+}
+
+.slick-dots li.slick-active button {
+  background-color: #7456df !important;
+}
+/* Active Slide Background */
+/* .slick-slide.slick-active div  {
+  background-color: #f4efef !important;
+  border-radius: 30px !important;
+  transition: all 0.3s ease;
+} */
